@@ -1,0 +1,47 @@
+{
+  "preset": "room",
+  "seed": 42,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "seconds": 5,
+  "camera": {
+    "mode": "slide",
+    "from": [
+      0.3,
+      1.24,
+      3.13
+    ],
+    "to": [
+      1.06,
+      1.24,
+      3.13
+    ],
+    "target": [
+      0.05,
+      0.635,
+      0
+    ],
+    "fov": 32
+  },
+  "items": [
+    {
+      "slug": "modern_arm_chair_01",
+      "x": -0.56,
+      "z": 0,
+      "rotation": 26
+    },
+    {
+      "slug": "side_table_01",
+      "x": 0.34,
+      "z": 0.13,
+      "rotation": -9
+    },
+    {
+      "slug": "potted_plant_01",
+      "x": 1.02,
+      "z": -0.2,
+      "rotation": 42
+    }
+  ]
+}

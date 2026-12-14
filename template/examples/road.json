@@ -1,0 +1,19 @@
+{
+  "preset": "road",
+  "seed": 42,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "seconds": 5,
+  "camera": {
+    "mode": "drive",
+    "height": 6.5,
+    "lookHeight": 3,
+    "start": 38,
+    "end": 15
+  },
+  "road": {
+    "bend": 14
+  },
+  "trees": 85
+}

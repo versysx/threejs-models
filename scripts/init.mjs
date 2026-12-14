@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const base=path.dirname(fileURLToPath(import.meta.url));
+const [dir,preset='forest']=process.argv.slice(2);
+if(!dir||!['room','city','forest','road','studio','valley'].includes(preset))throw Error('node init.mjs <new-dir> room|city|forest|road|studio|valley');
+fs.mkdirSync(dir);
+fs.cpSync(path.join(base,'../template'),dir,{recursive:true,filter:src=>!['node_modules','out','models'].includes(path.basename(src))});
+fs.copyFileSync(path.join(base,'render.mjs'),path.join(dir,'render.mjs'));
+fs.copyFileSync(path.join(dir,'examples',preset+'.json'),path.join(dir,'scene.json'));
+console.log('Project:',path.resolve(dir));

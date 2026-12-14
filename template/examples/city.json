@@ -1,0 +1,26 @@
+{
+  "preset": "city",
+  "seed": 42,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "seconds": 5,
+  "road": {
+    "width": 11,
+    "lanes": 4
+  },
+  "camera": {
+    "mode": "drive",
+    "height": 4.6,
+    "lookHeight": 4.4,
+    "start": 23,
+    "end": 0
+  },
+  "light": {
+    "direction": [
+      0.42,
+      1,
+      0.68
+    ]
+  }
+}

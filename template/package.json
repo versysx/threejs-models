@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "three": "0.183.0",
+    "playwright": "1.62.1"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "preset": "forest",
+  "seed": 42,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "seconds": 5,
+  "camera": {
+    "mode": "drive",
+    "height": 2.4,
+    "start": 24,
+    "end": 2,
+    "ease": false
+  },
+  "light": {
+    "fog": 0.017,
+    "direction": [
+      -0.6,
+      0.8,
+      -0.45
+    ]
+  }
+}
